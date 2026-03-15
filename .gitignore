@@ -1,0 +1,5 @@
+.DS_Store
+__pycache__/
+.cache/
+NOT SHARE/
+APS_2026_Schedule.ics
