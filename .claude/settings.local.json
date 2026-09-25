@@ -3,12 +3,12 @@
     "allow": [
       "WebFetch(domain:summit.aps.org)",
       "WebFetch(domain:makoshark-data.aps.org)",
-      "Bash(python3 -c \"import json; d=json.load\\(open\\(''/Users/mohammadb/Documents/GitHub/APS 2026 planning/.cache/aps_schedule/441/meeting.json''\\)\\); print\\(''Cached event_ids count:'', len\\(d.get\\(''event_ids'', []\\)\\)\\)\")",
+      "Bash(python3 -c \"import json; d=json.load\\(open\\(''/Users/mohammadb/Documents/GitHub/mbahram/APS 2026 planning/.cache/aps_schedule/441/meeting.json''\\)\\); print\\(''Cached event_ids count:'', len\\(d.get\\(''event_ids'', []\\)\\)\\)\")",
       "Bash(python3 pull_aps_schedule.py --out-dir . --timezone America/Denver --refresh)",
       "Bash(python3:*)",
-      "Bash(pandoc \"/Users/mohammadb/Documents/GitHub/APS 2026 planning/NOT SHARE/Mohammad Bahrami_Resume_XPRIZE.docx\" -o /tmp/cv_output.md)",
+      "Bash(pandoc \"/Users/mohammadb/Documents/GitHub/mbahram/APS 2026 planning/NOT SHARE/Mohammad Bahrami_Resume_XPRIZE.docx\" -o /tmp/cv_output.md)",
       "Bash(grep -n \"DMRG\\\\|Variational\\\\|Optimization\" /Users/mohammadb/Documents/GitHub/TensorNetworks/TensorNetworks/Kernel/*.wl)",
-      "Bash(wc -l /Users/mohammadb/Documents/GitHub/QuantumMachines/TransmonLab/TransmonLab/Kernel/*.wl)"
+      "Bash(wc -l /Users/mohammadb/Documents/GitHub/mbahram/TransmonLab/TransmonLab/Kernel/*.wl)"
     ]
   }
 }
